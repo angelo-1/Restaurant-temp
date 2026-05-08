@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850" role="img" aria-labelledby="title desc">
+  <title id="title">Fine dining table setting</title>
+  <desc id="desc">A luxury dining table with plates, linens, and soft warm lighting.</desc>
+  <rect width="1100" height="850" fill="#17100d"/>
+  <ellipse cx="548" cy="448" rx="470" ry="270" fill="#0a0c0c" opacity=".5"/>
+  <rect x="110" y="220" width="880" height="430" rx="50" fill="#3b2618"/>
+  <ellipse cx="330" cy="430" rx="142" ry="110" fill="#eee3d1"/><ellipse cx="330" cy="430" rx="84" ry="58" fill="#151b1a"/>
+  <ellipse cx="742" cy="430" rx="142" ry="110" fill="#eee3d1"/><ellipse cx="742" cy="430" rx="84" ry="58" fill="#151b1a"/>
+  <path d="M526 258c-38 84-34 176 12 274h31c46-98 50-190 12-274Z" fill="#e3d5bf" opacity=".3"/>
+  <path d="M544 530h24v170h-24Z" fill="#b38a53"/><ellipse cx="556" cy="708" rx="76" ry="13" fill="#b38a53"/>
+  <circle cx="552" cy="330" r="48" fill="#9c3027"/>
+</svg>

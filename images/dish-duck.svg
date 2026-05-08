@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Truffle glazed duck</title>
+  <desc id="desc">A dark premium plate with sliced duck, glaze, and fine herbs.</desc>
+  <rect width="900" height="700" fill="#17110e"/>
+  <ellipse cx="450" cy="360" rx="360" ry="205" fill="#080a0a" opacity=".62"/>
+  <ellipse cx="450" cy="330" rx="310" ry="176" fill="#e9dfce"/>
+  <ellipse cx="450" cy="330" rx="238" ry="128" fill="#151b1a"/>
+  <path d="M262 368c111-97 263-136 446-115 31 4 49 23 40 45-38 95-179 140-422 135-82-2-101-27-64-65Z" fill="#7e241d"/>
+  <path d="M346 318c79-53 176-75 292-67" fill="none" stroke="#dda157" stroke-width="30" stroke-linecap="round" opacity=".85"/>
+  <path d="M319 394c115 15 236 6 363-28" fill="none" stroke="#35110f" stroke-width="16" stroke-linecap="round"/>
+  <path d="M567 207c46-58 103-80 173-66-44 62-101 84-173 66Z" fill="#6d8f54"/>
+  <circle cx="304" cy="321" r="12" fill="#f0d17e"/><circle cx="647" cy="388" r="10" fill="#f0d17e"/>
+</svg>

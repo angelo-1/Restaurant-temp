@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Elegant restaurant interior</title>
+  <desc id="desc">A warm luxury restaurant dining room with pendant lighting and set tables.</desc>
+  <defs>
+    <linearGradient id="wall" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#111817"/><stop offset="1" stop-color="#392316"/></linearGradient>
+    <radialGradient id="lamp" cx="50%" cy="30%" r="60%"><stop stop-color="#ffdd88" stop-opacity=".8"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#wall)"/>
+  <rect y="565" width="1200" height="335" fill="#0c0d0d"/>
+  <path d="M0 560h1200" stroke="#9b7447" stroke-width="4" opacity=".4"/>
+  <g opacity=".75">
+    <ellipse cx="240" cy="235" rx="154" ry="210" fill="url(#lamp)"/>
+    <ellipse cx="600" cy="205" rx="180" ry="230" fill="url(#lamp)"/>
+    <ellipse cx="960" cy="235" rx="154" ry="210" fill="url(#lamp)"/>
+  </g>
+  <g stroke="#d4a760" stroke-width="5" opacity=".72"><path d="M240 0v185"/><path d="M600 0v160"/><path d="M960 0v185"/></g>
+  <g fill="#21150f"><ellipse cx="240" cy="194" rx="70" ry="22"/><ellipse cx="600" cy="170" rx="78" ry="24"/><ellipse cx="960" cy="194" rx="70" ry="22"/></g>
+  <g transform="translate(110 555)">
+    <ellipse cx="220" cy="150" rx="220" ry="58" fill="#090a0a" opacity=".55"/>
+    <rect x="75" y="70" width="290" height="116" rx="28" fill="#201611"/>
+    <ellipse cx="220" cy="71" rx="162" ry="44" fill="#7f5734"/>
+    <circle cx="174" cy="58" r="26" fill="#f0e5d0"/><circle cx="257" cy="66" r="21" fill="#f0e5d0"/>
+  </g>
+  <g transform="translate(475 610)">
+    <ellipse cx="170" cy="112" rx="170" ry="44" fill="#090a0a" opacity=".55"/>
+    <rect x="48" y="48" width="244" height="93" rx="25" fill="#211611"/>
+    <ellipse cx="170" cy="48" rx="132" ry="36" fill="#9a663b"/>
+    <circle cx="132" cy="40" r="21" fill="#f0e5d0"/><circle cx="203" cy="46" r="17" fill="#f0e5d0"/>
+  </g>
+  <g transform="translate(815 555)">
+    <ellipse cx="220" cy="150" rx="220" ry="58" fill="#090a0a" opacity=".55"/>
+    <rect x="75" y="70" width="290" height="116" rx="28" fill="#201611"/>
+    <ellipse cx="220" cy="71" rx="162" ry="44" fill="#7f5734"/>
+    <circle cx="174" cy="58" r="26" fill="#f0e5d0"/><circle cx="257" cy="66" r="21" fill="#f0e5d0"/>
+  </g>
+</svg>

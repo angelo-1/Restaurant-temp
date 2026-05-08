@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Chocolate velvet dessert</title>
+  <desc id="desc">A luxury chocolate dessert with berries and gold accents.</desc>
+  <rect width="900" height="700" fill="#101616"/>
+  <ellipse cx="450" cy="370" rx="342" ry="196" fill="#070909" opacity=".65"/>
+  <ellipse cx="450" cy="338" rx="292" ry="160" fill="#eee2ce"/>
+  <ellipse cx="450" cy="338" rx="220" ry="112" fill="#17110f"/>
+  <rect x="330" y="232" width="240" height="165" rx="38" fill="#4a2017"/>
+  <path d="M356 255h190v112H356Z" fill="#2a120e"/>
+  <path d="M330 286c65 34 145 35 240 0v78c-73 33-153 33-240 0Z" fill="#7f3a24"/>
+  <circle cx="604" cy="285" r="32" fill="#9d2030"/><circle cx="291" cy="364" r="25" fill="#be3140"/><circle cx="562" cy="414" r="20" fill="#e1b85e"/>
+  <path d="M414 205c24-45 62-69 116-71-20 49-59 73-116 71Z" fill="#728b51"/>
+</svg>

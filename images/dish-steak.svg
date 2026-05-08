@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Charcoal ribeye steak</title>
+  <desc id="desc">A premium ribeye steak with herbs, glaze, and golden potatoes on a dark fine dining plate.</desc>
+  <rect width="900" height="700" fill="#12100d"/>
+  <ellipse cx="450" cy="370" rx="360" ry="205" fill="#070808" opacity=".68"/>
+  <ellipse cx="450" cy="334" rx="312" ry="170" fill="#efe2cc"/>
+  <ellipse cx="450" cy="334" rx="240" ry="124" fill="#151817"/>
+  <path d="M276 338c36-89 141-134 278-116 105 14 157 68 133 137-31 89-164 130-301 93-89-24-135-51-110-114Z" fill="#5b1f18"/>
+  <path d="M320 319c39-46 119-72 221-58 68 9 112 37 124 74" fill="none" stroke="#c7853f" stroke-width="26" stroke-linecap="round" opacity=".75"/>
+  <path d="M341 397c113 29 222 15 326-42" fill="none" stroke="#24100d" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="279" cy="415" r="28" fill="#d4a251"/><circle cx="626" cy="430" r="24" fill="#e2b860"/><circle cx="673" cy="300" r="18" fill="#f0cf76"/>
+  <path d="M545 202c47-59 107-82 181-68-45 64-105 87-181 68Z" fill="#66864d"/>
+</svg>

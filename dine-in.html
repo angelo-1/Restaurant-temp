@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maison Aurelia dine-in table ordering page.">
+  <meta name="theme-color" content="#080d0d">
+  <title>Dine In | Maison Aurelia</title>
+  <link rel="preload" as="image" href="images/hero-restaurant.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ===== LOADING SCREEN START ===== -->
+  <div class="loader" id="loader" aria-hidden="true"><div class="loader-mark">MA</div></div>
+  <!-- ===== LOADING SCREEN END ===== -->
+
+  <!-- ===== STICKY NAVBAR START ===== -->
+  <header class="site-header scrolled" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Maison Aurelia home"><span class="brand-mark">MA</span><span class="brand-text">Maison Aurelia</span></a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+      <a href="index.html#menu">Menu</a><a href="delivery.html">Delivery</a><a href="pickup.html">Pickup</a><a href="dine-in.html">Dine In</a><a href="index.html#reservation">Reserve</a><a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-button cart-button" id="cartToggle" type="button" aria-label="Open cart" aria-expanded="false"><span class="cart-icon" aria-hidden="true"></span><span class="cart-badge" id="cartBadge">0</span></button>
+      <a class="button button-small" href="index.html#reservation">Book Table</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <!-- ===== STICKY NAVBAR END ===== -->
+
+  <main>
+    <!-- ===== DINE IN HERO START ===== -->
+    <section class="hero order-page-hero section-dark" aria-labelledby="dineInTitle">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Dine-in table order</p>
+        <h1 id="dineInTitle">Scan, order, and keep the evening moving.</h1>
+        <p class="hero-copy">A QR-friendly page for seated guests with table number, waiter notes, and service-aware ordering.</p>
+        <div class="hero-actions"><a class="button" href="#dineInMenu">Order From Table</a><a class="button button-outline" href="index.html#reservation">Book Table</a></div>
+      </div>
+    </section>
+    <!-- ===== DINE IN HERO END ===== -->
+
+    <!-- ===== DINE IN MENU START ===== -->
+    <section class="section table-order" id="dineInMenu" aria-labelledby="dineInMenuTitle">
+      <div class="container order-page-grid">
+        <div>
+          <div class="section-heading reveal"><p class="eyebrow">Table menu</p><h2 id="dineInMenuTitle">Designed for QR table ordering.</h2></div>
+          <div class="order-menu">
+            <article class="menu-card menu-card-visual reveal" data-category="starters">
+              <img src="images/dish-salad.svg" alt="Burrata with black fig" width="900" height="700" loading="lazy">
+              <div><h3>Burrata with Black Fig</h3><p>Aged balsamic, basil oil, toasted sourdough.</p><button class="mini-order" type="button" data-item="Table: Burrata with Black Fig" data-price="21">Add to order</button></div><span>$21</span>
+            </article>
+            <article class="menu-card menu-card-visual reveal" data-category="main">
+              <img src="images/dish-duck.svg" alt="Truffle glazed duck" width="900" height="700" loading="lazy">
+              <div><h3>Truffle Glazed Duck</h3><p>Dry-aged duck, smoked carrot puree, jus.</p><button class="mini-order" type="button" data-item="Table: Truffle Glazed Duck" data-price="46">Add to order</button></div><span>$46</span>
+            </article>
+            <article class="menu-card menu-card-visual reveal" data-category="drinks">
+              <img src="images/dish-cocktail.svg" alt="Garden No. 7 cocktail" width="900" height="700" loading="lazy">
+              <div><h3>Garden No. 7</h3><p>Cucumber, elderflower, lime, botanical spirit, tonic mist.</p><button class="mini-order" type="button" data-item="Table: Garden No. 7" data-price="17">Add to order</button></div><span>$17</span>
+            </article>
+          </div>
+        </div>
+        <aside class="order-sidebar reveal">
+          <h3>Table details</h3>
+          <form class="checkout-form" action="#" method="post">
+            <label><span>Table number</span><input type="text" name="table" placeholder="Table 12" required></label>
+            <label><span>Guest name</span><input type="text" name="name" placeholder="Guest name"></label>
+            <label><span>Service note</span><input type="text" name="note" placeholder="Fire mains later, allergy, waiter note"></label>
+            <button class="button form-button" type="submit">Send To Kitchen</button>
+          </form>
+          <div class="service-steps">
+            <article><strong>01</strong><h3>Scan</h3><p>Open the menu from the table QR.</p></article>
+            <article><strong>02</strong><h3>Order</h3><p>Add items and send to staff.</p></article>
+            <article><strong>03</strong><h3>Serve</h3><p>Kitchen and waiter stay in sync.</p></article>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <!-- ===== DINE IN MENU END ===== -->
+  </main>
+
+  <!-- ===== CART DRAWER START ===== -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer-backdrop" id="cartBackdrop"></div>
+    <div class="cart-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="cart-drawer-head"><div><p class="eyebrow">Your cart</p><h3 id="cartDrawerTitle">Maison Order</h3></div><button class="cart-drawer-close" id="cartClose" type="button" aria-label="Close cart">&times;</button></div>
+      <div class="cart-list" id="cartList"><p class="empty-cart">Add dishes from the menu to preview an order.</p></div>
+      <div class="cart-drawer-footer"><div class="cart-summary"><span>Subtotal</span><strong id="cartTotal">$0</strong></div><button class="button form-button" type="button">Review Checkout</button></div>
+    </div>
+  </aside>
+  <!-- ===== CART DRAWER END ===== -->
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

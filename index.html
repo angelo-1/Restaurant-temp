@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maison Aurelia is a premium modern restaurant website template for luxury dining brands.">
+  <meta name="theme-color" content="#080d0d">
+  <title>Maison Aurelia | Luxury Restaurant Template</title>
+
+  <!-- Preload the hero image for a faster first paint. -->
+  <link rel="preload" as="image" href="images/hero-restaurant.svg">
+
+  <!-- Fonts are intentionally limited to one provider request for performance. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ===== LOADING SCREEN START ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">MA</div>
+  </div>
+  <!-- ===== LOADING SCREEN END ===== -->
+
+  <!-- ===== STICKY NAVBAR START ===== -->
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#home" aria-label="Maison Aurelia home">
+      <span class="brand-mark">MA</span>
+      <span class="brand-text">Maison Aurelia</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+      <a href="#about">About</a>
+      <a href="#menu">Menu</a>
+      <a href="#order">Order</a>
+      <a href="delivery.html">Delivery</a>
+      <a href="pickup.html">Pickup</a>
+      <a href="dine-in.html">Dine In</a>
+      <a href="#featured">Dishes</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reservation">Reserve</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="icon-button cart-button" id="cartToggle" type="button" aria-label="Open cart" aria-expanded="false">
+        <span class="cart-icon" aria-hidden="true"></span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <a class="button button-small" href="#reservation">Book Table</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+  <!-- ===== STICKY NAVBAR END ===== -->
+
+  <main>
+    <!-- ===== HERO SECTION START ===== -->
+    <section class="hero section-dark" id="home" aria-labelledby="heroTitle">
+      <picture class="hero-media">
+        <img src="images/hero-restaurant.svg" alt="Luxury restaurant table with a plated fine dining dish" width="1800" height="1200">
+      </picture>
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Fine dining, delivery, and table ordering</p>
+        <h1 id="heroTitle">Maison Aurelia</h1>
+        <p class="hero-copy">Seasonal tasting menus, polished service, chef-led delivery, and table-side ordering designed for a high-end modern restaurant experience.</p>
+        <div class="hero-actions">
+          <a class="button" href="#menu">View Menu</a>
+          <a class="button button-outline" href="delivery.html">Order Online</a>
+          <a class="button button-outline" href="#reservation">Book Table</a>
+        </div>
+        <div class="hero-highlights" aria-label="Restaurant service highlights">
+          <span>Delivery</span>
+          <span>Pickup</span>
+          <span>Dine-in QR ordering</span>
+          <span>Private dining</span>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#about" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+    <!-- ===== HERO SECTION END ===== -->
+
+    <!-- ===== ABOUT SECTION START ===== -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">Our story</p>
+          <h2 id="aboutTitle">A quieter kind of luxury, served one plate at a time.</h2>
+          <p>Maison Aurelia blends old-world hospitality with a modern kitchen built around local growers, open-fire technique, and a cellar curated for long dinners.</p>
+          <p>Every detail is intentional: handmade ceramics, soft lighting, measured pacing, and menus that change with the best ingredients of the week.</p>
+          <div class="stats" aria-label="Restaurant highlights">
+            <div>
+              <strong data-count="12">0</strong>
+              <span>Seasonal courses</span>
+            </div>
+            <div>
+              <strong data-count="850">0</strong>
+              <span>Curated wines</span>
+            </div>
+            <div>
+              <strong data-count="98">0</strong>
+              <span>Guest rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-images reveal">
+          <img class="image-card image-tall" src="images/about-chef.svg" alt="Chef plating a premium restaurant dish" width="1000" height="1250" loading="lazy">
+          <img class="image-card image-wide" src="images/interior.svg" alt="Warm luxury restaurant interior" width="1200" height="900" loading="lazy">
+        </div>
+      </div>
+    </section>
+    <!-- ===== ABOUT SECTION END ===== -->
+
+    <!-- ===== MENU SECTION START ===== -->
+    <section class="section menu-section section-panel" id="menu" aria-labelledby="menuTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Signature menu</p>
+          <h2 id="menuTitle">A more visual menu built for browsing and ordering.</h2>
+          <p>Food images, categories, prices, and order buttons are editable directly in the HTML.</p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="tab active" type="button" data-filter="all">All</button>
+          <button class="tab" type="button" data-filter="starters">Starters</button>
+          <button class="tab" type="button" data-filter="main">Main Course</button>
+          <button class="tab" type="button" data-filter="desserts">Desserts</button>
+          <button class="tab" type="button" data-filter="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-grid menu-grid-visual">
+          <article class="menu-card menu-card-visual reveal" data-category="starters">
+            <img src="images/dish-salad.svg" alt="Burrata garden salad" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Oyster & Champagne Mignonette</h3>
+              <p>Cold-water oysters, citrus pearls, shallot, garden herbs.</p>
+              <button class="mini-order" type="button" data-item="Oyster & Champagne Mignonette" data-price="24">Add to order</button>
+            </div>
+            <span>$24</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="starters">
+            <img src="images/dish-salad.svg" alt="Burrata with black fig" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Burrata with Black Fig</h3>
+              <p>Hand-pulled burrata, aged balsamic, basil oil, toasted sourdough.</p>
+              <button class="mini-order" type="button" data-item="Burrata with Black Fig" data-price="21">Add to order</button>
+            </div>
+            <span>$21</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="main">
+            <img src="images/dish-duck.svg" alt="Truffle glazed duck" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Truffle Glazed Duck</h3>
+              <p>Dry-aged duck breast, smoked carrot puree, jus, shaved truffle.</p>
+              <button class="mini-order" type="button" data-item="Truffle Glazed Duck" data-price="46">Add to order</button>
+            </div>
+            <span>$46</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="main">
+            <img src="images/dish-saffron.svg" alt="Saffron lobster risotto" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Saffron Lobster Risotto</h3>
+              <p>Maine lobster, saffron rice, shellfish butter, preserved lemon.</p>
+              <button class="mini-order" type="button" data-item="Saffron Lobster Risotto" data-price="52">Add to order</button>
+            </div>
+            <span>$52</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="main">
+            <img src="images/dish-steak.svg" alt="Charcoal ribeye steak" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Charcoal Ribeye Steak</h3>
+              <p>Prime ribeye, roasted garlic butter, watercress, potato fondant.</p>
+              <button class="mini-order" type="button" data-item="Charcoal Ribeye Steak" data-price="58">Add to order</button>
+            </div>
+            <span>$58</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="main">
+            <img src="images/dish-pasta.svg" alt="Wild mushroom tagliatelle" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Wild Mushroom Tagliatelle</h3>
+              <p>Fresh pasta, porcini cream, aged parmesan, chive oil.</p>
+              <button class="mini-order" type="button" data-item="Wild Mushroom Tagliatelle" data-price="34">Add to order</button>
+            </div>
+            <span>$34</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="desserts">
+            <img src="images/dish-dessert.svg" alt="Chocolate velvet gateau" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Chocolate Velvet Gateau</h3>
+              <p>Single-origin chocolate, hazelnut praline, sea salt cream.</p>
+              <button class="mini-order" type="button" data-item="Chocolate Velvet Gateau" data-price="16">Add to order</button>
+            </div>
+            <span>$16</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="desserts">
+            <img src="images/dish-dessert.svg" alt="Yuzu creme brulee" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Yuzu Creme Brulee</h3>
+              <p>Silky custard, torched sugar, citrus segments, vanilla blossom.</p>
+              <button class="mini-order" type="button" data-item="Yuzu Creme Brulee" data-price="15">Add to order</button>
+            </div>
+            <span>$15</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="drinks">
+            <img src="images/dish-cocktail.svg" alt="Aurelia old fashioned cocktail" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Aurelia Old Fashioned</h3>
+              <p>Barrel-aged bourbon, demerara, smoked orange, aromatic bitters.</p>
+              <button class="mini-order" type="button" data-item="Aurelia Old Fashioned" data-price="19">Add to order</button>
+            </div>
+            <span>$19</span>
+          </article>
+          <article class="menu-card menu-card-visual reveal" data-category="drinks">
+            <img src="images/dish-cocktail.svg" alt="Garden No. 7 cocktail" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Garden No. 7</h3>
+              <p>Cucumber, elderflower, lime, botanical spirit, tonic mist.</p>
+              <button class="mini-order" type="button" data-item="Garden No. 7" data-price="17">Add to order</button>
+            </div>
+            <span>$17</span>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== MENU SECTION END ===== -->
+
+    <!-- ===== FEATURED DISHES SECTION START ===== -->
+    <section class="section featured" id="featured" aria-labelledby="featuredTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Chef's selection</p>
+          <h2 id="featuredTitle">Featured dishes guests remember.</h2>
+        </div>
+        <div class="dish-grid">
+          <article class="dish-card reveal">
+            <img src="images/dish-saffron.svg" alt="Saffron lobster risotto" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Saffron Lobster Risotto</h3>
+              <p>Shellfish butter, preserved lemon, and roasted fennel.</p>
+              <span>$52</span>
+            </div>
+          </article>
+          <article class="dish-card reveal">
+            <img src="images/dish-duck.svg" alt="Truffle glazed duck" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Truffle Glazed Duck</h3>
+              <p>Smoked carrot, black garlic, and red wine jus.</p>
+              <span>$46</span>
+            </div>
+          </article>
+          <article class="dish-card reveal">
+            <img src="images/dish-dessert.svg" alt="Chocolate velvet dessert" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Chocolate Velvet</h3>
+              <p>Praline, berries, sea salt cream, and gold leaf.</p>
+              <span>$16</span>
+            </div>
+          </article>
+          <article class="dish-card reveal">
+            <img src="images/dish-steak.svg" alt="Charcoal ribeye steak" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Charcoal Ribeye</h3>
+              <p>Roasted garlic butter, potato fondant, and watercress.</p>
+              <span>$58</span>
+            </div>
+          </article>
+          <article class="dish-card reveal">
+            <img src="images/dish-pasta.svg" alt="Wild mushroom tagliatelle" width="900" height="700" loading="lazy">
+            <div>
+              <h3>Mushroom Tagliatelle</h3>
+              <p>Porcini cream, aged parmesan, and chive oil.</p>
+              <span>$34</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== FEATURED DISHES SECTION END ===== -->
+
+    <!-- ===== ONLINE ORDER SECTION START ===== -->
+    <section class="section order-section section-panel" id="order" aria-labelledby="orderTitle">
+      <div class="container order-grid">
+        <div class="order-copy reveal">
+          <p class="eyebrow">Online order</p>
+          <h2 id="orderTitle">Choose how your guests order.</h2>
+          <p>Each service has its own dedicated page with tailored copy, menu items, and checkout fields.</p>
+        </div>
+        <div class="service-card-grid reveal">
+          <a class="service-card" href="delivery.html">
+            <img src="images/dish-saffron.svg" alt="Delivery menu dish" width="900" height="700" loading="lazy">
+            <div class="service-card-body">
+              <span class="eyebrow">Delivery</span>
+              <h3>Send premium food to guests at home.</h3>
+              <p>Address details, delivery notes, and a curated at-home menu.</p>
+              <span class="service-card-meta"><span>30-45 min</span><span>Hot packed</span></span>
+            </div>
+          </a>
+          <a class="service-card" href="pickup.html">
+            <img src="images/dish-steak.svg" alt="Pickup menu dish" width="900" height="700" loading="lazy">
+            <div class="service-card-body">
+              <span class="eyebrow">Pickup</span>
+              <h3>Fast collection without losing the luxury feel.</h3>
+              <p>Pickup time, guest name, and chef-ready takeaway items.</p>
+              <span class="service-card-meta"><span>25 min</span><span>No queue</span></span>
+            </div>
+          </a>
+          <a class="service-card" href="dine-in.html">
+            <img src="images/gallery-table.svg" alt="Dine-in table ordering" width="1100" height="850" loading="lazy">
+            <div class="service-card-body">
+              <span class="eyebrow">Dine In</span>
+              <h3>QR table ordering for seated guests.</h3>
+              <p>Table number, waiter notes, and order-to-kitchen style flow.</p>
+              <span class="service-card-meta"><span>QR menu</span><span>Table service</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== ONLINE ORDER SECTION END ===== -->
+
+    <!-- ===== GALLERY SECTION START ===== -->
+    <section class="section gallery-section section-panel" id="gallery" aria-labelledby="galleryTitle">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2 id="galleryTitle">A cinematic dining room for slow evenings.</h2>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item reveal tall" type="button" data-lightbox="images/gallery-bar.svg" aria-label="Preview cocktail bar image">
+            <img src="images/gallery-bar.svg" alt="Luxury cocktail bar" width="900" height="1100" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="images/interior.svg" aria-label="Preview restaurant interior image">
+            <img src="images/interior.svg" alt="Elegant restaurant interior" width="1200" height="900" loading="lazy">
+          </button>
+          <button class="gallery-item reveal wide" type="button" data-lightbox="images/gallery-table.svg" aria-label="Preview dining table image">
+            <img src="images/gallery-table.svg" alt="Fine dining table setting" width="1100" height="850" loading="lazy">
+          </button>
+          <button class="gallery-item reveal" type="button" data-lightbox="images/dish-dessert.svg" aria-label="Preview dessert image">
+            <img src="images/dish-dessert.svg" alt="Chocolate dessert plate" width="900" height="700" loading="lazy">
+          </button>
+        </div>
+      </div>
+    </section>
+    <!-- ===== GALLERY SECTION END ===== -->
+
+    <!-- ===== TESTIMONIALS SECTION START ===== -->
+    <section class="section testimonials" aria-labelledby="testimonialTitle">
+      <div class="container testimonial-grid">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Guest notes</p>
+          <h2 id="testimonialTitle">Warm service, exquisite pacing, memorable plates.</h2>
+        </div>
+        <div class="review-slider reveal" id="reviewSlider" aria-live="polite">
+          <article class="review-card active">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"A flawless anniversary dinner. The tasting menu felt refined without being formal for its own sake."</p>
+            <strong>Elena Morris</strong>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"Beautiful room, incredible wine pairing, and service that seemed to know exactly when to appear."</p>
+            <strong>Daniel Park</strong>
+          </article>
+          <article class="review-card">
+            <div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <p>"The duck and dessert alone are worth returning for. Luxury that still feels personal."</p>
+            <strong>Maya Iyer</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== TESTIMONIALS SECTION END ===== -->
+
+    <!-- ===== RESERVATION SECTION START ===== -->
+    <section class="section reservation section-dark" id="reservation" aria-labelledby="reservationTitle">
+      <div class="container reservation-grid">
+        <div class="reservation-copy reveal">
+          <p class="eyebrow">Reservations</p>
+          <h2 id="reservationTitle">Book an evening at Maison Aurelia.</h2>
+          <p>This frontend-only form is ready to connect to your booking system, inbox, or CRM. Required fields are already marked for accessible validation.</p>
+        </div>
+        <form class="reservation-form reveal" action="#" method="post">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required>
+          </label>
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>
+            <span>Phone</span>
+            <input type="tel" name="phone" placeholder="+1 555 012 3456" required>
+          </label>
+          <label>
+            <span>Date</span>
+            <input type="date" name="date" required>
+          </label>
+          <label>
+            <span>Time</span>
+            <input type="time" name="time" required>
+          </label>
+          <label>
+            <span>Guests</span>
+            <select name="guests" required>
+              <option value="">Select guests</option>
+              <option>2 Guests</option>
+              <option>3 Guests</option>
+              <option>4 Guests</option>
+              <option>5 Guests</option>
+              <option>6+ Guests</option>
+            </select>
+          </label>
+          <button class="button form-button" type="submit">Request Table</button>
+        </form>
+      </div>
+    </section>
+    <!-- ===== RESERVATION SECTION END ===== -->
+
+    <!-- ===== CONTACT SECTION START ===== -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">Visit us</p>
+          <h2 id="contactTitle">A polished room tucked beside the riverfront.</h2>
+          <ul class="contact-list">
+            <li><strong>Address</strong><span>18 Aurelia Lane, New York, NY 10013</span></li>
+            <li><strong>Phone</strong><a href="tel:+15550123456">+1 555 012 3456</a></li>
+            <li><strong>Email</strong><a href="mailto:hello@maisonaurelia.com">hello@maisonaurelia.com</a></li>
+            <li><strong>Opening hours</strong><span>Tue-Sun, 5:00 PM - 11:30 PM</span></li>
+          </ul>
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="X">X</a>
+          </div>
+        </div>
+        <div class="map-card reveal">
+          <iframe
+            title="Maison Aurelia map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=New%20York%20NY&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+    <!-- ===== CONTACT SECTION END ===== -->
+  </main>
+
+  <!-- ===== FOOTER SECTION START ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="#home" aria-label="Maison Aurelia home">
+          <span class="brand-mark">MA</span>
+          <span class="brand-text">Maison Aurelia</span>
+        </a>
+        <p>Premium dining website template for restaurants, lounges, chefs, and hospitality brands.</p>
+      </div>
+      <div>
+        <h3>Quick links</h3>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="delivery.html">Delivery</a>
+        <a href="pickup.html">Pickup</a>
+        <a href="dine-in.html">Dine In</a>
+        <a href="#reservation">Reservations</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <form class="newsletter" action="#" method="post">
+        <h3>Newsletter</h3>
+        <label>
+          <span class="sr-only">Email address</span>
+          <input type="email" name="newsletter-email" placeholder="Email address">
+        </label>
+        <button class="button button-small" type="submit">Join</button>
+      </form>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Maison Aurelia. All rights reserved.</span>
+    </div>
+  </footer>
+  <!-- ===== FOOTER SECTION END ===== -->
+
+  <!-- ===== FLOATING ACTIONS START ===== -->
+  <a class="whatsapp-button" href="https://wa.me/15550123456" aria-label="Chat on WhatsApp">WA</a>
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
+  <a class="mobile-sticky-cta" href="delivery.html">Order Online</a>
+  <!-- ===== FLOATING ACTIONS END ===== -->
+
+  <!-- ===== CART DRAWER START ===== -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer-backdrop" id="cartBackdrop"></div>
+    <div class="cart-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="cart-drawer-head">
+        <div>
+          <p class="eyebrow">Your cart</p>
+          <h3 id="cartDrawerTitle">Maison Order</h3>
+        </div>
+        <button class="cart-drawer-close" id="cartClose" type="button" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-list" id="cartList">
+        <p class="empty-cart">Add dishes from the menu to preview an order.</p>
+      </div>
+      <div class="cart-drawer-footer">
+        <div class="cart-summary">
+          <span>Subtotal</span>
+          <strong id="cartTotal">$0</strong>
+        </div>
+        <a class="button form-button" href="delivery.html">Checkout</a>
+      </div>
+    </div>
+  </aside>
+  <!-- ===== CART DRAWER END ===== -->
+
+  <!-- ===== LIGHTBOX START ===== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery preview" hidden>
+    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <img src="" alt="">
+  </div>
+  <!-- ===== LIGHTBOX END ===== -->
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

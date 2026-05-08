@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Signature cocktail</title>
+  <desc id="desc">A premium amber cocktail with citrus and herbs in a coupe glass.</desc>
+  <rect width="900" height="700" fill="#101515"/>
+  <ellipse cx="450" cy="568" rx="260" ry="54" fill="#070909" opacity=".65"/>
+  <path d="M282 116h336c-30 141-83 231-159 270h-18c-76-39-129-129-159-270Z" fill="#e8dbc7" opacity=".25"/>
+  <path d="M324 176h252c-22 88-62 146-121 174h-10c-59-28-99-86-121-174Z" fill="#d38b35" opacity=".82"/>
+  <path d="M441 378h18v174h-18Z" fill="#b88f59"/>
+  <ellipse cx="450" cy="564" rx="132" ry="22" fill="#b88f59"/>
+  <circle cx="536" cy="196" r="42" fill="#de6f3c"/>
+  <path d="M398 111c31-51 75-75 132-73-27 55-71 79-132 73Z" fill="#718e56"/>
+  <path d="M282 116c94 31 206 31 336 0" fill="none" stroke="#f0d397" stroke-width="9" opacity=".85"/>
+</svg>

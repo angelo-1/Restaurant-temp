@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Maison Aurelia delivery ordering page.">
+  <meta name="theme-color" content="#080d0d">
+  <title>Delivery | Maison Aurelia</title>
+  <link rel="preload" as="image" href="images/hero-restaurant.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ===== LOADING SCREEN START ===== -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-mark">MA</div>
+  </div>
+  <!-- ===== LOADING SCREEN END ===== -->
+
+  <!-- ===== STICKY NAVBAR START ===== -->
+  <header class="site-header scrolled" id="siteHeader">
+    <a class="brand" href="index.html" aria-label="Maison Aurelia home">
+      <span class="brand-mark">MA</span>
+      <span class="brand-text">Maison Aurelia</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+      <a href="index.html#menu">Menu</a>
+      <a href="delivery.html">Delivery</a>
+      <a href="pickup.html">Pickup</a>
+      <a href="dine-in.html">Dine In</a>
+      <a href="index.html#reservation">Reserve</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-button cart-button" id="cartToggle" type="button" aria-label="Open cart" aria-expanded="false">
+        <span class="cart-icon" aria-hidden="true"></span>
+        <span class="cart-badge" id="cartBadge">0</span>
+      </button>
+      <a class="button button-small" href="index.html#reservation">Book Table</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+  <!-- ===== STICKY NAVBAR END ===== -->
+
+  <main>
+    <!-- ===== DELIVERY HERO START ===== -->
+    <section class="hero order-page-hero section-dark" aria-labelledby="deliveryTitle">
+      <div class="hero-content reveal">
+        <p class="eyebrow">Delivery order</p>
+        <h1 id="deliveryTitle">Luxury dining, delivered beautifully.</h1>
+        <p class="hero-copy">A curated delivery menu with insulated packing, elegant presentation, and clear guest address details.</p>
+        <div class="hero-actions">
+          <a class="button" href="#deliveryMenu">Start Order</a>
+          <a class="button button-outline" href="pickup.html">Switch to Pickup</a>
+        </div>
+      </div>
+    </section>
+    <!-- ===== DELIVERY HERO END ===== -->
+
+    <!-- ===== DELIVERY MENU START ===== -->
+    <section class="section section-panel" id="deliveryMenu" aria-labelledby="deliveryMenuTitle">
+      <div class="container order-page-grid">
+        <div>
+          <div class="section-heading reveal">
+            <p class="eyebrow">Delivery menu</p>
+            <h2 id="deliveryMenuTitle">Chef-packed dishes for at-home dining.</h2>
+          </div>
+          <div class="order-menu">
+            <article class="menu-card menu-card-visual reveal" data-category="main">
+              <img src="images/dish-saffron.svg" alt="Saffron lobster risotto" width="900" height="700" loading="lazy">
+              <div>
+                <h3>Saffron Lobster Risotto</h3>
+                <p>Shellfish butter, preserved lemon, reheating note included.</p>
+                <button class="mini-order" type="button" data-item="Delivery: Saffron Lobster Risotto" data-price="52">Add to order</button>
+              </div>
+              <span>$52</span>
+            </article>
+            <article class="menu-card menu-card-visual reveal" data-category="main">
+              <img src="images/dish-duck.svg" alt="Truffle glazed duck" width="900" height="700" loading="lazy">
+              <div>
+                <h3>Truffle Glazed Duck</h3>
+                <p>Smoked carrot, jus packed separately, shaved truffle.</p>
+                <button class="mini-order" type="button" data-item="Delivery: Truffle Glazed Duck" data-price="46">Add to order</button>
+              </div>
+              <span>$46</span>
+            </article>
+            <article class="menu-card menu-card-visual reveal" data-category="desserts">
+              <img src="images/dish-dessert.svg" alt="Chocolate velvet gateau" width="900" height="700" loading="lazy">
+              <div>
+                <h3>Chocolate Velvet Gateau</h3>
+                <p>Hazelnut praline, sea salt cream, chilled presentation.</p>
+                <button class="mini-order" type="button" data-item="Delivery: Chocolate Velvet Gateau" data-price="16">Add to order</button>
+              </div>
+              <span>$16</span>
+            </article>
+          </div>
+        </div>
+        <aside class="order-sidebar reveal">
+          <h3>Delivery details</h3>
+          <form class="checkout-form" action="#" method="post">
+            <label><span>Name</span><input type="text" name="name" placeholder="Guest name" required></label>
+            <label><span>Phone</span><input type="tel" name="phone" placeholder="+1 555 012 3456" required></label>
+            <label><span>Address</span><input type="text" name="address" placeholder="Street, building, suite" required></label>
+            <label><span>Delivery note</span><input type="text" name="note" placeholder="Concierge, gate code, allergies"></label>
+            <button class="button form-button" type="submit">Send Delivery Order</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+    <!-- ===== DELIVERY MENU END ===== -->
+  </main>
+
+  <!-- ===== CART DRAWER START ===== -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="cart-drawer-backdrop" id="cartBackdrop"></div>
+    <div class="cart-drawer-panel" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="cart-drawer-head">
+        <div><p class="eyebrow">Your cart</p><h3 id="cartDrawerTitle">Maison Order</h3></div>
+        <button class="cart-drawer-close" id="cartClose" type="button" aria-label="Close cart">&times;</button>
+      </div>
+      <div class="cart-list" id="cartList"><p class="empty-cart">Add dishes from the menu to preview an order.</p></div>
+      <div class="cart-drawer-footer">
+        <div class="cart-summary"><span>Subtotal</span><strong id="cartTotal">$0</strong></div>
+        <button class="button form-button" type="button">Review Checkout</button>
+      </div>
+    </div>
+  </aside>
+  <!-- ===== CART DRAWER END ===== -->
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

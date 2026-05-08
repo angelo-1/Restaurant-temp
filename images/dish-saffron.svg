@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Saffron lobster risotto</title>
+  <desc id="desc">A premium plated saffron risotto with seafood and herbs.</desc>
+  <rect width="900" height="700" fill="#121817"/>
+  <ellipse cx="450" cy="360" rx="360" ry="205" fill="#080a0a" opacity=".6"/>
+  <ellipse cx="450" cy="330" rx="310" ry="176" fill="#f3ead8"/>
+  <ellipse cx="450" cy="330" rx="230" ry="126" fill="#1b2221"/>
+  <path d="M286 329c74-95 259-120 379-53 79 44 80 113 3 154-103 55-315 41-399-25-35-28-29-49 17-76Z" fill="#d9963c"/>
+  <path d="M335 294c58-40 174-59 257-26 61 25 80 70 34 101-70 46-231 36-299-16-34-26-35-36 8-59Z" fill="#f3c063"/>
+  <path d="M522 234c49-66 117-94 204-84-47 72-114 101-204 84Z" fill="#78975d"/>
+  <circle cx="365" cy="368" r="18" fill="#fff0bd"/><circle cx="588" cy="332" r="15" fill="#fff0bd"/><circle cx="489" cy="413" r="11" fill="#923024"/>
+</svg>

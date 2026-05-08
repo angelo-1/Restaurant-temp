@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="700" viewBox="0 0 900 700" role="img" aria-labelledby="title desc">
+  <title id="title">Burrata garden salad</title>
+  <desc id="desc">A colorful burrata salad with greens, figs, citrus, and herbs on a premium plate.</desc>
+  <rect width="900" height="700" fill="#111715"/>
+  <ellipse cx="450" cy="370" rx="352" ry="198" fill="#080909" opacity=".62"/>
+  <ellipse cx="450" cy="336" rx="306" ry="170" fill="#eee2ce"/>
+  <ellipse cx="450" cy="336" rx="235" ry="123" fill="#16201a"/>
+  <circle cx="450" cy="330" r="72" fill="#f3eadc"/>
+  <path d="M330 300c-42-54-30-101 36-141 45 73 33 120-36 141Z" fill="#6f9350"/>
+  <path d="M537 305c31-67 84-102 160-105-27 76-80 111-160 105Z" fill="#7aa15b"/>
+  <path d="M337 403c-74-4-119-39-137-105 80-4 126 31 137 105Z" fill="#5d8349"/>
+  <circle cx="326" cy="349" r="24" fill="#9b2737"/><circle cx="572" cy="377" r="21" fill="#d47a3f"/><circle cx="518" cy="251" r="18" fill="#f0cc68"/>
+  <path d="M391 380c56 26 119 26 188 0" fill="none" stroke="#d6a85e" stroke-width="12" stroke-linecap="round"/>
+</svg>
